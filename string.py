@@ -1,0 +1,6 @@
+string=str(input("Enter the string"))
+print(string)
+print("The first 5 character of the string is", string[:5])
+print("The first 5 character of the string is", string[:-3])
+print("The first 5 character of the string is", string[::-1])
+print("Every 2nd character of the string is", string[::2])
